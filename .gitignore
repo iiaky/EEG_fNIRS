@@ -1,0 +1,6 @@
+sourcedata/
+derivatives/
+sub-*
+
+.ipynb_checkpoints/
+.DS_Store
