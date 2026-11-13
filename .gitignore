@@ -4,3 +4,6 @@ sub-*
 
 .ipynb_checkpoints/
 .DS_Store
+
+environment.yml
+
