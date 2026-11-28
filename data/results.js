@@ -1,0 +1,1 @@
+window.RESULTS={"rows":[{"subject":"sub-01","fnirs_lda":0.192,"eeg_cnn":null,"fusion":null},{"subject":"sub-02","fnirs_lda":0.175,"eeg_cnn":null,"fusion":null},{"subject":"sub-03","fnirs_lda":0.183,"eeg_cnn":null,"fusion":null},{"subject":"sub-18","fnirs_lda":0.25,"eeg_cnn":null,"fusion":null}],"chance":0.25,"note":"fNIRS HbO mean+slope, window (3, 6) s, leave-one-run-out"};

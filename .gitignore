@@ -1,6 +1,10 @@
 sourcedata/
 derivatives/
+papers/
 sub-*
+
+yy.\ PAPERS/
+zz.\ DOWNLOADING\ DATA/
 
 .ipynb_checkpoints/
 .DS_Store
