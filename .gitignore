@@ -1,6 +1,7 @@
 sourcedata/
 derivatives/
 papers/
+preprocessed/
 sub-*
 
 yy.\ PAPERS/

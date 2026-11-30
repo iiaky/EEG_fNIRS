@@ -1,1 +1,1 @@
-window.INDEX={"subjects":["sub-01","sub-02","sub-03","sub-18"],"motor0":[8,9,11,41,42,43,44,45,24,25,27],"classes":["mi_l2r","mi_t2b","mi_ul2lr","mi_ur2ll"]};
+window.INDEX={"subjects":["sub-01","sub-02","sub-03","sub-06","sub-08","sub-09","sub-10","sub-11","sub-12","sub-14","sub-15","sub-16","sub-18"],"motor0":[8,9,11,41,42,43,44,45,24,25,27],"classes":["mi_l2r","mi_t2b","mi_ul2lr","mi_ur2ll"]};
